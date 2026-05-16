@@ -1,0 +1,27 @@
+INVOICE
+
+From: Acme Design Studio
+Email: billing@acmedesign.io
+
+To: Juan Mora / TechCorp CR
+
+Invoice #: INV-2026-0089
+Issue Date: May 1, 2026
+Due Date: May 31, 2026
+
+-------------------------------------------------
+SERVICES RENDERED
+-------------------------------------------------
+UI/UX Design for Dashboard         x1    $3,200.00
+Design System Documentation        x1      $800.00
+Revision rounds                    x3      $150.00 each
+
+-------------------------------------------------
+Subtotal:                                $4,450.00
+Tax (13% VAT):                            $578.50
+TOTAL DUE:                             $5,028.50 USD
+-------------------------------------------------
+
+Payment via wire transfer only.
+Late payments subject to 2% monthly interest.
+Thank you for your business.

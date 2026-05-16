@@ -1,0 +1,23 @@
+{
+    "id": "evt_3PQkL2KZ6eIhZ0Mb1dXq9tRn",
+    "object": "event",
+    "type": "payment_intent.succeeded",
+    "created": 1747310400,
+    "data": {
+      "object": {
+        "id": "pi_3PQkL2KZ6eIhZ0Mb1dXq9tRn",
+        "object": "payment_intent",
+        "amount": 502850,
+        "currency": "usd",
+        "status": "succeeded",
+        "description": "Invoice INV-2026-0089 - UI/UX Design Services",
+        "receipt_email": "juan@techcorpcr.com",
+        "metadata": {
+          "customer_name": "Juan Mora",
+          "invoice_id": "INV-2026-0089",
+          "plan": "agency"
+        },
+        "created": 1747310400
+      }
+    }
+  }

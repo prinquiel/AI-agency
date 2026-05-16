@@ -1,0 +1,22 @@
+# LLM
+anthropic
+
+# Agent framework
+langgraph
+langchain-anthropic
+
+# Search & scraping
+tavily-python
+beautifulsoup4
+requests
+
+# Data & validation
+pydantic
+python-dotenv
+
+# API (later)
+fastapi
+uvicorn
+
+psycopg2-binary
+resend
